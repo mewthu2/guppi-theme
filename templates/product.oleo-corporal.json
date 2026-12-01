@@ -278,24 +278,28 @@
         "v1": {
           "type": "video",
           "settings": {
+            "video": "shopify://files/videos/video natureza.mov",
             "label": "Vídeos"
           }
         },
         "v2": {
           "type": "video",
           "settings": {
+            "video": "shopify://files/videos/guppi-legendado-vertical.mp4",
             "label": "Vídeos"
           }
         },
         "v3": {
           "type": "video",
           "settings": {
+            "video": "shopify://files/videos/guppi-unboxing-90s-v3.mp4",
             "label": "Vídeos"
           }
         },
         "v4": {
           "type": "video",
           "settings": {
+            "video": "shopify://files/videos/Canva Video Export (1).mp4",
             "label": "Vídeos"
           }
         }
@@ -306,7 +310,6 @@
         "v3",
         "v4"
       ],
-      "disabled": true,
       "settings": {
         "title": "Güppi na rotina",
         "intro": "O cuidado em movimento."

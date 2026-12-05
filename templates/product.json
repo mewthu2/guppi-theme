@@ -11,6 +11,7 @@
   "sections": {
     "gp_marquee_cmQnFz": {
       "type": "gp-marquee",
+      "disabled": true,
       "name": "Güppi · Faixa animada",
       "settings": {
         "text": "PRÉ-VENDA –  PRÉ-VENDA  –  PRÉ-VENDA  –",

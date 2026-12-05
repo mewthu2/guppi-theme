@@ -190,6 +190,7 @@
     },
     "countdown_hwtzge": {
       "type": "countdown",
+      "disabled": true,
       "name": "Contagem regressiva",
       "settings": {
         "end_date": "2026-12-05",

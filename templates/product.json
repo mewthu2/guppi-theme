@@ -11,6 +11,7 @@
   "sections": {
     "gp_marquee_cmQnFz": {
       "type": "gp-marquee",
+      "disabled": true,
       "name": "Güppi · Faixa animada",
       "settings": {
         "text": "PRÉ-VENDA –  PRÉ-VENDA  –  PRÉ-VENDA  –",
@@ -62,8 +63,8 @@
         "intro": "",
         "pix_discount": 0,
         "pix_label": "no Pix",
-        "notice_title": "Atenção: produto em pré-venda",
-        "notice_text": "Os pedidos realizados durante a pré-venda serão enviados a partir de 30/11. O prazo de entrega informado no checkout começa a contar após a postagem",
+        "notice_title": "",
+        "notice_text": "",
         "buy_label": "Comprar",
         "sticky": true
       }
@@ -157,8 +158,8 @@
           "type": "column",
           "settings": {
             "icon": "gift",
-            "heading": "4.  Leve com você",
-            "text": "<p><br/>Pendure o Mini Body Splash na bolsa e reaplique a fragrância quando quiser ao longo do dia.<br/><br/></p>",
+            "heading": "4. Pergunte pra quem chega perto",
+            "text": "<p>Pele aveludada, fragrância envolvente e aquele cheirinho que dá vontade de ficar perto.<br/><br/></p>",
             "product": "",
             "link_label": "",
             "link": ""
@@ -190,6 +191,7 @@
     },
     "countdown_hwtzge": {
       "type": "countdown",
+      "disabled": true,
       "name": "Contagem regressiva",
       "settings": {
         "end_date": "2026-12-05",
@@ -215,7 +217,7 @@
           "type": "ai_gen_block_1ccfd08",
           "settings": {
             "desktop_width_percent": 100,
-            "video": "shopify://files/videos/copy_0B6422B2-A295-42DB-9A96-2979423E6C46.mov",
+            "video": "shopify://files/videos/video natureza.mov",
             "video_fit": "cover",
             "heading": "Dá vontade de sentir de novo.",
             "intro": "",
@@ -241,7 +243,7 @@
         "eyebrow": "VANILLA CASHMERE",
         "title": "Cheiro de pele macia,\ncomo um toque de cashmere.",
         "text": "Fragrância autoral, cremosa e envolvente.",
-        "link_label": "Conheça o kit de pré-venda ↑",
+        "link_label": "",
         "link": "",
         "bg": "",
         "show_wave": false,

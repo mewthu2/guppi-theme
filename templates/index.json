@@ -15,8 +15,8 @@
         "slide_xeTFKn": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/guppi-banner-figma-alta-4096x1494.png",
-            "image_mobile": "shopify://shop_images/banner_guppi_mobile_1080x768_cac6786e-187b-4d2f-92de-db30a076b9e4.png",
+            "video": "shopify://files/videos/copy_8D6CEBE7-5424-41F1-BE1D-352AC1CC1828.mov",
+            "video_mobile": "shopify://files/videos/copy_665B7D5E-ABEF-417A-A813-C2A0A1D328A4.mov",
             "link": "shopify://collections/kits",
             "link_label": "Ver mais"
           }
@@ -187,32 +187,12 @@
     "creators": {
       "type": "gp-creators",
       "blocks": {
-        "r1": {
-          "type": "reel",
-          "settings": {
-            "video": "shopify://files/videos/copy_0B6422B2-A295-42DB-9A96-2979423E6C46.mov",
-            "product": "",
-            "title": "Vídeos\nCreators",
-            "caption": "(arrastar para ver mais)",
-            "bg": "#cf0058"
-          }
-        },
         "r2": {
           "type": "reel",
           "settings": {
-            "video": "shopify://files/videos/GRWM Ingrid .mp4",
+            "video": "shopify://files/videos/guppi-legendado-vertical.mp4",
             "product": "",
             "title": "Vídeo\nCreator 2",
-            "caption": "",
-            "bg": "#cf0058"
-          }
-        },
-        "r3": {
-          "type": "reel",
-          "settings": {
-            "video": "shopify://files/videos/Unboxing ANA (1).mp4",
-            "product": "",
-            "title": "Vídeo\nCreator 3",
             "caption": "",
             "bg": "#cf0058"
           }
@@ -226,13 +206,33 @@
             "caption": "",
             "bg": "#cf0058"
           }
+        },
+        "r3": {
+          "type": "reel",
+          "settings": {
+            "video": "shopify://files/videos/guppi-unboxing-90s-v3.mp4",
+            "product": "",
+            "title": "Vídeo\nCreator 3",
+            "caption": "",
+            "bg": "#cf0058"
+          }
+        },
+        "r1": {
+          "type": "reel",
+          "settings": {
+            "video": "shopify://files/videos/copy_0B6422B2-A295-42DB-9A96-2979423E6C46.mov",
+            "product": "",
+            "title": "Vídeos\nCreators",
+            "caption": "(arrastar para ver mais)",
+            "bg": "#cf0058"
+          }
         }
       },
       "block_order": [
-        "r1",
         "r2",
+        "r4",
         "r3",
-        "r4"
+        "r1"
       ],
       "settings": {
         "eyebrow": "Pele perfumada, todo dia",

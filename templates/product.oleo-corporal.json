@@ -62,8 +62,8 @@
         "intro": "Nutrição intensa, toque sedoso e nada de sensação pegajosa.",
         "pix_discount": 0,
         "pix_label": "no Pix",
-        "notice_title": "Atenção: produto em pré-venda",
-        "notice_text": "Os pedidos realizados durante a pré-venda serão enviados a partir de 30/11. O prazo de entrega informado no checkout começa a contar após a postagem",
+        "notice_title": "",
+        "notice_text": "",
         "buy_label": "Comprar",
         "sticky": true
       }
@@ -278,24 +278,28 @@
         "v1": {
           "type": "video",
           "settings": {
+            "video": "shopify://files/videos/video natureza.mov",
             "label": "Vídeos"
           }
         },
         "v2": {
           "type": "video",
           "settings": {
+            "video": "shopify://files/videos/guppi-legendado-vertical.mp4",
             "label": "Vídeos"
           }
         },
         "v3": {
           "type": "video",
           "settings": {
+            "video": "shopify://files/videos/guppi-unboxing-90s-v3.mp4",
             "label": "Vídeos"
           }
         },
         "v4": {
           "type": "video",
           "settings": {
+            "video": "shopify://files/videos/Canva Video Export (1).mp4",
             "label": "Vídeos"
           }
         }
@@ -306,10 +310,75 @@
         "v3",
         "v4"
       ],
-      "disabled": true,
       "settings": {
         "title": "Güppi na rotina",
         "intro": "O cuidado em movimento."
+      }
+    },
+    "testimonials_JpHie7": {
+      "type": "testimonials",
+      "blocks": {
+        "testimonial_Lz9gLe": {
+          "type": "testimonial",
+          "settings": {
+            "rating": 5,
+            "quote": "Sou apaixonada por baunilha, mas nunca tinha sentido uma fragrância assim. É delicada, confortável e nada óbvia.",
+            "author": "Mari D",
+            "product": ""
+          }
+        },
+        "testimonial_dKybzH": {
+          "type": "testimonial",
+          "settings": {
+            "rating": 5,
+            "quote": "Usei o óleo e o body splash juntos e fiquei apaixonada pelo cheiro. Dá vontade de passar toda hora!",
+            "author": "Ana P",
+            "product": ""
+          }
+        },
+        "testimonial_GmwmYz": {
+          "type": "testimonial",
+          "settings": {
+            "rating": 5,
+            "quote": "É um cheiro de banho tomado, mas com um fundo de baunilha muito aconchegante. Não é aquela baunilha enjoativa!",
+            "author": "Ingrid",
+            "product": ""
+          }
+        },
+        "testimonial_NUwchN": {
+          "type": "testimonial",
+          "settings": {
+            "rating": 5,
+            "quote": "Virou item obrigatório na minha rotina. Recomendo demais!",
+            "author": "Camila D",
+            "product": ""
+          }
+        },
+        "testimonial_Ux3cfE": {
+          "type": "testimonial",
+          "settings": {
+            "rating": 5,
+            "quote": "Sempre tive preguiça de usar óleo corporal porque odiava ficar grudenta. Esse deixa a pele muito macia, sem aquela sensação pesada.",
+            "author": "Daniela P",
+            "product": ""
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_Lz9gLe",
+        "testimonial_dKybzH",
+        "testimonial_GmwmYz",
+        "testimonial_NUwchN",
+        "testimonial_Ux3cfE"
+      ],
+      "name": "Depoimentos",
+      "settings": {
+        "subheading": "Quem usa, ama",
+        "heading": "O que nossas clientes dizem",
+        "columns": 3,
+        "color_scheme": "",
+        "padding_top": 64,
+        "padding_bottom": 64
       }
     },
     "story": {
@@ -351,6 +420,7 @@
     "band",
     "actives",
     "videos",
+    "testimonials_JpHie7",
     "story",
     "news"
   ]

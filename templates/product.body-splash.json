@@ -62,6 +62,8 @@
         "intro": "O conforto de um abraço, em forma de fragrância.",
         "pix_discount": 0,
         "pix_label": "no Pix",
+        "notice_title": "",
+        "notice_text": "",
         "buy_label": "Comprar",
         "sticky": true
       }
@@ -88,6 +90,72 @@
         "box_text": "Explore as notas e sensações da nossa fragrância.",
         "button_label": "Sinta o cheiro GÜPPI",
         "button_link": "/pages/cheiro-guppi"
+      }
+    },
+    "testimonials_R6cpem": {
+      "type": "testimonials",
+      "blocks": {
+        "testimonial_9F3cp6": {
+          "type": "testimonial",
+          "settings": {
+            "rating": 5,
+            "quote": "Finalmente uma baunilha que não tem aquele cheiro exageradamente doce. Muito gostoso e confortável de usar.",
+            "author": "Fernanda L.",
+            "product": ""
+          }
+        },
+        "testimonial_PWMtwC": {
+          "type": "testimonial",
+          "settings": {
+            "rating": 5,
+            "quote": "Sou muito chata com perfumes de baunilha porque acho a maioria enjoativa, mas esse me surpreendeu muito! É doce na medida certa.",
+            "author": "Mariana A.",
+            "product": ""
+          }
+        },
+        "testimonial_6rAyCM": {
+          "type": "testimonial",
+          "settings": {
+            "rating": 5,
+            "quote": "Tem um cheiro de banho tomado tão gostoso! Passo principalmente antes de dormir, virou meu ritual.",
+            "author": "Isabela M.",
+            "product": ""
+          }
+        },
+        "testimonial_cq8gL3": {
+          "type": "testimonial",
+          "settings": {
+            "rating": 5,
+            "quote": "Que cheiro maravilhoso! Tem alguma coisa nessa fragrância que dá uma sensação de conforto absurda.",
+            "author": "Gabriela S.",
+            "product": ""
+          }
+        },
+        "testimonial_8U6dyq": {
+          "type": "testimonial",
+          "settings": {
+            "rating": 5,
+            "quote": "Não consigo explicar esse cheiro, é aconchegante e delicado ao mesmo tempo. Apaixonada!",
+            "author": "Laura R.",
+            "product": ""
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_9F3cp6",
+        "testimonial_PWMtwC",
+        "testimonial_6rAyCM",
+        "testimonial_cq8gL3",
+        "testimonial_8U6dyq"
+      ],
+      "name": "Depoimentos",
+      "settings": {
+        "subheading": "Quem usa, ama",
+        "heading": "O que nossas clientes dizem",
+        "columns": 3,
+        "color_scheme": "",
+        "padding_top": 64,
+        "padding_bottom": 64
       }
     },
     "videos": {
@@ -151,6 +219,7 @@
     "main",
     "band",
     "campaign",
+    "testimonials_R6cpem",
     "videos",
     "news"
   ]

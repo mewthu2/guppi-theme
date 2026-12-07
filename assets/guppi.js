@@ -261,8 +261,8 @@
   }
 
   // Botão de som em todo vídeo sem controles (todos começam mudos)
-  var ICON_OFF = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4Z"/><path d="m16 9.5 5 5m0-5-5 5" fill="none"/></svg>';
-  var ICON_ON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4Z"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none"/></svg>';
+  var ICON_OFF = '<svg viewBox="1 0 22 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4Z"/><path d="m16 9.5 5 5m0-5-5 5" fill="none"/></svg>';
+  var ICON_ON = '<svg viewBox="1.5 0 21 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4Z"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none"/></svg>';
   function setSound(v, on) {
     v.muted = !on;
     var b = v._gpSound;

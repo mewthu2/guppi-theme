@@ -34,6 +34,24 @@
         "wave_color_3": "#decff0"
       }
     },
+    "featured_collection_3VYcA8": {
+      "type": "featured-collection",
+      "name": "Coleção em destaque",
+      "settings": {
+        "subheading": "",
+        "heading": "Os mais vendidos",
+        "show_all_products": true,
+        "collection": "",
+        "products": [],
+        "limit": 8,
+        "columns": 4,
+        "layout": "carousel",
+        "show_view_all": true,
+        "color_scheme": "",
+        "padding_top": 64,
+        "padding_bottom": 64
+      }
+    },
     "hotspots": {
       "type": "gp-hotspots",
       "blocks": {
@@ -378,6 +396,7 @@
   },
   "order": [
     "hero",
+    "featured_collection_3VYcA8",
     "hotspots",
     "line",
     "vanilla",

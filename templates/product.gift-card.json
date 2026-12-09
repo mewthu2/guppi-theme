@@ -172,6 +172,7 @@
         "column_TemWbd",
         "column_bfcMbH"
       ],
+      "disabled": true,
       "name": "Multicoluna",
       "settings": {
         "subheading": "Monte sua rotina",
@@ -227,6 +228,7 @@
         "video_kBk7bj",
         "video_yP3UWQ"
       ],
+      "disabled": true,
       "name": "Güppi · Vídeos de uso",
       "settings": {
         "title": "Güppi na rotina",
@@ -235,7 +237,6 @@
     },
     "countdown_hwtzge": {
       "type": "countdown",
-      "disabled": true,
       "name": "Contagem regressiva",
       "settings": {
         "end_date": "2026-12-05",
@@ -276,16 +277,19 @@
       "block_order": [
         "ai_gen_block_1ccfd08_jgcQJQ"
       ],
+      "disabled": true,
       "name": "Güppi campanha vídeo",
       "settings": {}
     },
     "blocks_nymBph": {
       "type": "_blocks",
+      "disabled": true,
       "name": "Güppi campanha vídeo",
       "settings": {}
     },
     "gp_story_3jQTFb": {
       "type": "gp-story",
+      "disabled": true,
       "name": "Güppi · Texto central",
       "settings": {
         "style": "story",

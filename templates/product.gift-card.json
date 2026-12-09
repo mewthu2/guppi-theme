@@ -235,7 +235,7 @@
         "intro": "O cuidado em movimento."
       }
     },
-    "countdown_hwtzge": {
+    "countdown_hwtzge": { "disabled": true,
       "type": "countdown",
       "name": "Contagem regressiva",
       "settings": {

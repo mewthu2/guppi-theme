@@ -40,7 +40,7 @@ select[data-gp-variant]{display:none}
 var root=document.querySelector('[data-gift-recipient]');
 var vsel=document.querySelector('select[data-gp-variant]');
 var dbtns=document.querySelectorAll('[data-gift-denom]');
-dbtns.forEach(function(b){b.addEventListener('click',function(){dbtns.forEach(function(x){x.classList.remove('is-active')});b.classList.add('is-active');if(vsel){vsel.value=b.getAttribute('data-gift-denom');vsel.dispatchEvent(new Event('change',{bubbles:true}));}});});
+dbtns.forEach(function(b){b.addEventListener('click',function(){dbtns.forEach(function(x){x.classList.remove('is-active')});b.classList.add('is-active');var vs=document.querySelector('select[data-gp-variant]');if(vs){vs.value=b.getAttribute('data-gift-denom');vs.dispatchEvent(new Event('change',{bubbles:true}));}});});
 if(!root) return;
 var cb=root.querySelector('[data-gift-recipient-checkbox]');
 var flag=root.querySelector('[data-gift-recipient-flag]');

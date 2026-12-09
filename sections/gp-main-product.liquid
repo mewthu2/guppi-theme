@@ -86,7 +86,7 @@
     {%- if intro != blank -%}<p class="gp-pdp-intro">{{ intro }}</p>{%- endif -%}
 
     {%- form 'product', product, id: form_id, novalidate: 'novalidate', data-product-form: '' -%}
-{%- if true -%}<!-- GCDBG2[gc={{ product.gift_card | default: "NIL" }}|type={{ product.type | default: "NIL" }}|tpl={{ template }}|tags={{ product.tags | join: ";" }}] -->
+{%- if product.gift_card? -%}
 {%- render 'gift-card-recipient-form', product: product -%}
 {%- endif -%}
       {%- if product.has_only_default_variant -%}

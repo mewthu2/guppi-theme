@@ -189,6 +189,50 @@
         "padding_bottom": 64
       }
     },
+    "gp_videos_tPy84a": {
+      "type": "gp-videos",
+      "blocks": {
+        "video_UKpq6b": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/copy_E6FDF6EA-8093-41D9-91B9-847970B28E85.mov",
+            "label": "Vídeos"
+          }
+        },
+        "video_NiUXTU": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/copy_E091895C-CAD8-425B-A4F6-22A566CD8178.mov",
+            "label": "Vídeos"
+          }
+        },
+        "video_kBk7bj": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/video natureza.mov",
+            "label": "Vídeos"
+          }
+        },
+        "video_yP3UWQ": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/guppi-legendado-vertical.mp4",
+            "label": "Vídeos"
+          }
+        }
+      },
+      "block_order": [
+        "video_UKpq6b",
+        "video_NiUXTU",
+        "video_kBk7bj",
+        "video_yP3UWQ"
+      ],
+      "name": "Güppi · Vídeos de uso",
+      "settings": {
+        "title": "Güppi na rotina",
+        "intro": "O cuidado em movimento."
+      }
+    },
     "countdown_hwtzge": {
       "type": "countdown",
       "disabled": true,
@@ -212,26 +256,6 @@
     },
     "blocks_nymBph": {
       "type": "_blocks",
-      "blocks": {
-        "ai_gen_block_1ccfd08_yYchiw": {
-          "type": "ai_gen_block_1ccfd08",
-          "settings": {
-            "desktop_width_percent": 100,
-            "video": "shopify://files/videos/video natureza.mov",
-            "video_fit": "cover",
-            "heading": "Dá vontade de sentir de novo.",
-            "intro": "",
-            "card_heading": "Como é sentir Vanilla Cashmere?",
-            "card_text": "Explore as notas e sensações da nossa fragrância.",
-            "button_label": "Sinta o cheiro GÜPPI",
-            "button_link": "/pages/cheiro-guppi"
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": [
-        "ai_gen_block_1ccfd08_yYchiw"
-      ],
       "name": "Güppi campanha vídeo",
       "settings": {}
     },
@@ -258,6 +282,7 @@
     "main",
     "image_with_text_9ar76m",
     "multicolumn_6QyTNL",
+    "gp_videos_tPy84a",
     "countdown_hwtzge",
     "blocks_nymBph",
     "gp_story_3jQTFb"

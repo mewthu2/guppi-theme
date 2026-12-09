@@ -86,6 +86,9 @@
     {%- if intro != blank -%}<p class="gp-pdp-intro">{{ intro }}</p>{%- endif -%}
 
     {%- form 'product', product, id: form_id, novalidate: 'novalidate', data-product-form: '' -%}
+{%- if product.gift_card -%}
+{%- render 'gift-card-recipient-form', product: product -%}
+{%- endif -%}
       {%- if product.has_only_default_variant -%}
         <input type="hidden" name="id" value="{{ current_variant.id }}">
       {%- else -%}

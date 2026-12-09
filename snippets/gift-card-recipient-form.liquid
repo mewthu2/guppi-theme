@@ -1,4 +1,13 @@
 {%- if product.gift_card? -%}
+{%- unless product.has_only_default_variant -%}
+<div class="gp-gift-denoms" data-gift-denoms>{%- for variant in product.variants -%}<button type="button" class="gp-gift-denoms__btn{% if forloop.first %} is-active{% endif %}" data-gift-denom="{{ variant.id }}">{{ variant.title }}</button>{%- endfor -%}</div>
+{%- endunless -%}
+<style>
+.gp-gift-denoms{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+.gp-gift-denoms__btn{font:inherit;font-weight:600;font-size:15px;padding:10px 22px;border-radius:999px;border:1px solid #d9d2e9;background:#fff;color:#2f2545;cursor:pointer}
+.gp-gift-denoms__btn.is-active{background:#a786db;border-color:#a786db;color:#fff}
+select[data-gp-variant]{display:none}
+</style>
 <div class="gp-gift-recipient" data-gift-recipient>
 <label class="gp-gift-recipient__toggle">
 <input type="checkbox" data-gift-recipient-checkbox>

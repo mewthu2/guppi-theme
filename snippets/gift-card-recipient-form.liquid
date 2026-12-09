@@ -1,0 +1,54 @@
+{%- if product.gift_card -%}
+<div class="gp-gift-recipient" data-gift-recipient>
+<label class="gp-gift-recipient__toggle">
+<input type="checkbox" data-gift-recipient-checkbox>
+<span>Quero enviar como presente</span>
+</label>
+<input type="hidden" name="properties[__shopify_send_gift_card_to_recipient]" value="1" data-gift-recipient-flag disabled>
+<div class="gp-gift-recipient__fields" data-gift-recipient-fields hidden>
+<p class="gp-gift-recipient__error" data-gift-recipient-error hidden>Confira o e-mail do presenteado</p><label>Nome do presenteado
+<input type="text" name="properties[Recipient name]" maxlength="100" autocomplete="off">
+</label>
+<label>E-mail do presenteado
+<input type="email" name="properties[Recipient email]" data-gift-recipient-email autocomplete="off">
+</label>
+<label>Mensagem personalizada
+<textarea name="properties[Message]" rows="3" maxlength="200"></textarea>
+</label>
+<label>Data de envio do presente
+<input type="date" name="properties[Send on]" data-gift-recipient-date>
+</label>
+</div>
+</div><style>
+.gp-gift-recipient{margin:16px 0;font:inherit}
+.gp-gift-recipient__toggle{display:flex;align-items:center;gap:8px;cursor:pointer;font-weight:600}
+.gp-gift-recipient__fields{display:grid;gap:12px;margin-top:12px}
+.gp-gift-recipient__fields label{display:grid;gap:4px;font-size:14px}
+.gp-gift-recipient__fields input,.gp-gift-recipient__fields textarea{width:100%;padding:10px 12px;border:1px solid #d9d2e9;border-radius:8px;font:inherit;background:#fff;box-sizing:border-box}
+.gp-gift-recipient__error{color:#b3261e;font-size:13px;margin:0}
+</style><script>
+(function(){
+var root=document.querySelector('[data-gift-recipient]');
+if(!root) return;
+var cb=root.querySelector('[data-gift-recipient-checkbox]');
+var flag=root.querySelector('[data-gift-recipient-flag]');
+var fields=root.querySelector('[data-gift-recipient-fields]');
+var email=root.querySelector('[data-gift-recipient-email]');
+var date=root.querySelector('[data-gift-recipient-date]');
+var err=root.querySelector('[data-gift-recipient-error]');
+var form=root.closest('form');
+function pad(n){return (n<10?'0':'')+n;}
+function iso(d){return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());}
+var today=new Date(); date.min=iso(today);
+var max=new Date(); max.setDate(max.getDate()+90); date.max=iso(max);
+function sync(){var on=cb.checked; fields.hidden=!on; flag.disabled=!on;
+var inputs=fields.querySelectorAll('input,textarea');
+for(var i=0;i<inputs.length;i++){inputs[i].disabled=!on;}if(!on){err.hidden=true;}}
+cb.addEventListener('change',sync); sync();
+if(form){form.addEventListener('submit',function(e){
+if(!cb.checked) return;
+if(!email.value || !email.checkValidity()){e.preventDefault(); e.stopImmediatePropagation(); err.hidden=false; email.focus();}
+});}
+})();
+</script>
+{%- endif -%}

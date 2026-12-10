@@ -78,8 +78,35 @@
         "color": "#f6f3ea"
       }
     },
+    "blocks_FWQRbH": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_1ccfd08_n4ikMM": {
+          "type": "ai_gen_block_1ccfd08",
+          "name": "Güppi campanha vídeo",
+          "settings": {
+            "desktop_width_percent": 100,
+            "video": "shopify://files/videos/guppi-notas-legendado.mp4",
+            "video_fit": "cover",
+            "heading": "Dá vontade de sentir de novo.",
+            "intro": "",
+            "card_heading": "Como é sentir Vanilla Cashmere?",
+            "card_text": "Explore as notas e sensações da nossa fragrância.",
+            "button_label": "Sinta o cheiro GÜPPI",
+            "button_link": "shopify://pages/cheiro-guppi"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_1ccfd08_n4ikMM"
+      ],
+      "name": "Güppi campanha vídeo",
+      "settings": {}
+    },
     "campaign": {
       "type": "gp-campaign",
+      "disabled": true,
       "settings": {
         "image": "shopify://shop_images/JFR_2023.jpg",
         "ph_label": "FOTO DO ENSAIO",
@@ -221,6 +248,7 @@
   "order": [
     "main",
     "band",
+    "blocks_FWQRbH",
     "campaign",
     "testimonials_R6cpem",
     "videos",

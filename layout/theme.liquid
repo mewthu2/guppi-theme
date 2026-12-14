@@ -146,5 +146,23 @@ e.head.appendChild(js)})(window,document,'guppi','https://track.guppi.com.br/api
     <ul hidden>
       <li id="a11y-new-window-message">{{ 'accessibility.link_messages.new_window' | t }}</li>
     </ul>
+    <script>
+(function() {
+  function getCookie(name) {
+    var m = document.cookie.match(new RegExp('(?:^|; )' + name + '=([^;]*)'));
+    return m ? decodeURIComponent(m[1]) : null;
+  }
+  var fbp = getCookie('_fbp'), fbc = getCookie('_fbc');
+  if (!fbp && !fbc) return;
+  var attrs = {};
+  if (fbp) attrs._fbp = fbp;
+  if (fbc) attrs._fbc = fbc;
+  fetch('/cart/update.js', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ attributes: attrs })
+  });
+})();
+</script>
   </body>
 </html>
